@@ -9,7 +9,7 @@
     <relativePath/> <!-- lookup parent from repository -->
   </parent>
   <groupId>com.epam</groupId>
-  <artifactId>epam-lab-2025</artifactId>
+  <artifactId>epam-lab-2025-discovery-service</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <name>epam-lab-2025</name>
   <url/>
